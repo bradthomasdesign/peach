@@ -123,7 +123,7 @@ const siteConfig: SiteConfig = {
   name: 'Peculiar Peach',
   description:
     'Peculiar Peach — based in Staunton, Virginia.',
-  url: SITE_URL || 'https://www.peculiarpeach.com',
+  url: SITE_URL || 'https://peculiarpeach.com',
   ogImage: '/og-default.svg',
   author: 'Peculiar Peach',
   email: 'hello@peculiarpeach.com',
